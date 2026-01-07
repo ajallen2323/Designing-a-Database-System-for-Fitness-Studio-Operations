@@ -1,5 +1,5 @@
 # Designing-a-Database-System-for-Fitness-Studio-Operations
-SQL: The goal of this project is to design a database system for a fitness studio that manages and 
+SQL: The goal of this class project is to design a database system for a fitness studio that manages and 
 organizes member information, class signups, equipment usage, and workout goals. The data 
 stores information about the members, their membership types, the classes they sign up for, the 
 trainers for those classes, and the equipment they use.  
